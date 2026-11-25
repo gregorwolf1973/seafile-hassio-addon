@@ -1,0 +1,13 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    paths: ["seafile/**"]
+  workflow_dispatch:
+jobs:
+  seafile:
+    permissions: {contents: read, packages: write}
+    uses: gregorwolf1973/ha-addons/.github/workflows/build-addon.yaml@main
+    with:
+      addon: "seafile"
+      image: "ghcr.io/gregorwolf1973/{arch}-addon-seafile"

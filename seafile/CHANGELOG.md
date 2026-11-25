@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.12
+- Prebuilt images from GitHub Container Registry: installs and updates no
+  longer build locally.
+
 ## 0.2.11 — 2026-11-15
 
 - **Seafile image pinned to `12.0.14`.** The add-on used
